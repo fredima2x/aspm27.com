@@ -1,6 +1,5 @@
 .hero-section,
-.service-section,
-.about-section {
+.service-section {
   width: min(100% - 64px, var(--content-width));
   margin: 0 auto;
 }
@@ -12,7 +11,7 @@
   grid-template-columns: minmax(0, 1.35fr) minmax(250px, 0.65fr);
   align-items: center;
   gap: clamp(48px, 9vw, 140px);
-  padding: 76px 0 112px;
+  padding: 76px 0;
 }
 
 .hero-copy {
@@ -34,8 +33,7 @@
 }
 
 .hero-section h1,
-.service-content h2,
-.about-content h2 {
+.service-content h2 {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
   font-weight: 400;
@@ -81,19 +79,6 @@
   color: var(--muted);
   font-size: 0.78rem;
   line-height: 1.6;
-}
-
-.hero-bottomline {
-  position: absolute;
-  right: 0;
-  bottom: 26px;
-  left: 0;
-  display: flex;
-  justify-content: space-between;
-  border-top: 1px solid var(--line);
-  padding-top: 12px;
-  color: var(--muted);
-  font-size: 0.68rem;
 }
 
 .service-section {
@@ -178,11 +163,11 @@
     min-height: auto;
     grid-template-columns: 1fr;
     gap: 50px;
-    padding: 68px 18px 90px;
+    padding: 68px 18px 70px;
   }
 
   .hero-section h1 {
-    font-size: clamp(5.2rem, 20vw, 8rem);
+    font-size: clamp(3.25rem, 16vw, 6rem);
   }
 
   .hero-description {
@@ -192,14 +177,6 @@
 
   .service-note {
     max-width: 420px;
-  }
-
-  .hero-bottomline {
-    right: 18px;
-    left: 18px;
-    bottom: 24px;
-    gap: 10px;
-    font-size: 0.62rem;
   }
 
   .service-section {

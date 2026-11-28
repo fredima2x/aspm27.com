@@ -63,11 +63,6 @@ main {
   width: 100%;
 }
 
-.hero-bottomline {
-  font-size: 0.68rem;
-  line-height: 1.4;
-}
-
 .button {
   min-height: 56px;
   display: inline-flex;
