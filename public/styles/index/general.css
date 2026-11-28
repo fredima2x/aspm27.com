@@ -1,9 +1,16 @@
 :root {
-  --theme:  rgb(0, 219 , 124);
-  --background: rgb(220, 240, 220);
-  --black: rgb(30, 30, 30);
-  --white: rgb(240, 240, 240);
-  --gray: rgb(67, 67, 67);
+  color-scheme: light;
+  --ink: #101611;
+  --black: #1e1e1e;
+  --white: #f0f0f0;
+  --theme: #00db7c;
+  --gray: #434343;
+  --paper: #f2f3ec;
+  --paper-deep: #e7e9df;
+  --accent: #c5f85a;
+  --muted: #6b7269;
+  --line: rgba(16, 22, 17, 0.2);
+  --content-width: 1240px;
 }
 
 *,
@@ -12,74 +19,123 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
 body {
-  padding: 0px;
-  margin: 0px;
-  min-height: 100vh;
-  background-color: var(--black);
-  background-image: linear-gradient(to left, rgba(0, 219, 124, 0.3), rgba(0, 255, 145, 0.5));
+  min-width: 320px;
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Google Sans", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body,
+button,
+a {
+  font-family: "Google Sans", Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+}
+
+.button-dark:focus-visible {
+  outline: 2px solid var(--paper);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px var(--ink);
 }
 
 main {
   width: 100%;
-  padding-top: 0px;
 }
 
-button {
-  cursor: pointer;
+.eyebrow,
+.section-label,
+.art-topline,
+.art-caption,
+.hero-bottomline,
+.message-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-transform: uppercase;
 }
 
-.content-centered-column,
-.content-centered-row {
-  display: flex;
+.button {
+  min-height: 56px;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 26px;
+  padding: 0 22px;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  background: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: background-color 160ms ease, color 160ms ease;
 }
 
-.content-centered-column {
-  flex-direction: column;
+.button:hover {
+  color: var(--paper);
+  background: var(--ink);
 }
 
-.content-centered-row {
-  flex-direction: row;
+.button span,
+.text-link span {
+  font-size: 1.1rem;
+  transition: transform 160ms ease;
 }
 
-@media (max-width: 700px) {
-  header {
-    position: static;
-    justify-content: center;
-    padding: 10px 12px;
+.button:hover span,
+.text-link:hover span {
+  transform: translate(2px, -2px);
+}
+
+.button-small {
+  min-height: 44px;
+  gap: 18px;
+  padding: 0 16px;
+  font-size: 0.82rem;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 0;
+  border-bottom: 1px solid currentColor;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 
-  header > div,
-  header nav {
-    flex: 1 1 100%;
-  }
-
-  header nav {
-    order: 3;
-  }
-
-  main {
-    width: 100%;
-    padding-top: 0px;
-  }
-
-  section {
-    flex-direction: column;
-    gap: 24px;
-  }
-
-  section aside {
-    width: 100%;
-    flex-basis: auto;
-  }
-
-  .big {
-    font-size: clamp(2.25rem, 12vw, 4rem);
-  }
-
-  .medium {
-    font-size: 1.1rem;
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }
