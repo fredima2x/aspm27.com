@@ -1,15 +1,14 @@
 :root {
   color-scheme: light;
-  --ink: #101611;
+  --ink: #20221d;
   --black: #1e1e1e;
   --white: #f0f0f0;
   --theme: #00db7c;
-  --gray: #434343;
-  --paper: #f2f3ec;
-  --paper-deep: #e7e9df;
-  --accent: #c5f85a;
-  --muted: #6b7269;
-  --line: rgba(16, 22, 17, 0.2);
+  --paper: #f4f3ed;
+  --paper-deep: #ebeae3;
+  --accent: #dce2d1;
+  --muted: #666960;
+  --line: rgba(32, 34, 29, 0.22);
   --content-width: 1240px;
 }
 
@@ -29,14 +28,14 @@ body {
   margin: 0;
   color: var(--ink);
   background: var(--paper);
-  font-family: "Google Sans", Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
 body,
 button,
 a {
-  font-family: "Google Sans", Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 a {
@@ -64,17 +63,9 @@ main {
   width: 100%;
 }
 
-.eyebrow,
-.section-label,
-.art-topline,
-.art-caption,
-.hero-bottomline,
-.message-label {
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
+.hero-bottomline {
+  font-size: 0.68rem;
   line-height: 1.4;
-  text-transform: uppercase;
 }
 
 .button {
@@ -82,13 +73,13 @@ main {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 26px;
-  padding: 0 22px;
+  gap: 20px;
+  padding: 0 18px;
   border: 1px solid var(--ink);
   color: var(--ink);
   background: var(--accent);
-  font-size: 0.9rem;
-  font-weight: 700;
+  font-size: 0.88rem;
+  font-weight: 600;
   transition: background-color 160ms ease, color 160ms ease;
 }
 
@@ -99,13 +90,7 @@ main {
 
 .button span,
 .text-link span {
-  font-size: 1.1rem;
-  transition: transform 160ms ease;
-}
-
-.button:hover span,
-.text-link:hover span {
-  transform: translate(2px, -2px);
+  font-size: 1rem;
 }
 
 .button-small {
@@ -121,8 +106,8 @@ main {
   gap: 14px;
   padding: 8px 0;
   border-bottom: 1px solid currentColor;
-  font-size: 0.88rem;
-  font-weight: 700;
+  font-size: 0.84rem;
+  font-weight: 600;
 }
 
 @media (prefers-reduced-motion: reduce) {
